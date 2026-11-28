@@ -1,0 +1,2 @@
+if (!window._data) window._data = {};
+window._data["app-config"] = {"refunds.cancelSubscriptionForm":{"contactOptionList":["telegram","email"]},"contentAdmin.urls":{"local":"https://dev.admin.praktikum.yandex.ru","dev":"https://dev.admin.praktikum.yandex.ru","testing":"https://testing.admin.praktikum.yandex.ru","prestable":"https://prestable.admin.praktikum.yandex-team.ru","production":"https://prestable.admin.praktikum.yandex-team.ru"}};
